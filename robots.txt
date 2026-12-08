@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nirs-website.vercel.app/sitemap.xml
